@@ -1,0 +1,170 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mes maquettes</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display",
+                 "Helvetica Neue", Arial, sans-serif;
+    background: #f5f5f7;
+    color: #1d1d1f;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 25px;
+}
+
+.container {
+    width: 100%;
+    max-width: 760px;
+    text-align: center;
+}
+
+.tag {
+    display: inline-block;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    color: #86868b;
+    margin-bottom: 25px;
+}
+
+h1 {
+    font-size: clamp(42px, 8vw, 68px);
+    font-weight: 700;
+    letter-spacing: -3px;
+    margin-bottom: 18px;
+}
+
+.subtitle {
+    font-size: 19px;
+    line-height: 1.5;
+    color: #86868b;
+    margin-bottom: 65px;
+}
+
+.versions {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.version {
+    background: white;
+    border-radius: 25px;
+    padding: 35px 25px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.035);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.version:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 30px rgba(0,0,0,0.08);
+}
+
+.version-number {
+    font-size: 13px;
+    font-weight: 600;
+    color: #86868b;
+    letter-spacing: 1px;
+    margin-bottom: 12px;
+}
+
+.version h2 {
+    font-size: 27px;
+    letter-spacing: -1px;
+    margin-bottom: 12px;
+}
+
+.version p {
+    color: #86868b;
+    font-size: 14px;
+    margin-bottom: 27px;
+}
+
+.button {
+    display: inline-block;
+    text-decoration: none;
+    color: white;
+    background: #0071e3;
+    padding: 13px 25px;
+    border-radius: 30px;
+    font-size: 15px;
+    font-weight: 600;
+    transition: all 0.25s ease;
+}
+
+.button:hover {
+    background: #0077ed;
+    transform: scale(1.04);
+}
+
+.footer {
+    margin-top: 65px;
+    color: #a1a1a6;
+    font-size: 12px;
+}
+
+@media (max-width: 550px) {
+    .versions {
+        grid-template-columns: 1fr;
+    }
+
+    .subtitle {
+        margin-bottom: 40px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="tag">ESPACE DE PRÉSENTATION</div>
+
+    <h1>Mes maquettes.</h1>
+
+    <p class="subtitle">
+        Retrouvez ici les différentes versions<br>
+        de mon projet.
+    </p>
+
+    <div class="versions">
+
+        <div class="version">
+            <div class="version-number">VERSION 01</div>
+            <h2>V1.</h2>
+            <p>Première version de la maquette.</p>
+            <a href="V1.html" class="button">Découvrir →</a>
+        </div>
+
+        <div class="version">
+            <div class="version-number">VERSION 02</div>
+            <h2>V2.</h2>
+            <p>Deuxième version de la maquette.</p>
+            <a href="V2.html" class="button">Découvrir →</a>
+        </div>
+
+    </div>
+
+    <div class="footer">
+        © 2026 — Présentation du projet
+    </div>
+
+</div>
+
+</body>
+</html>
